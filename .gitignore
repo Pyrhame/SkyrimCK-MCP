@@ -1,0 +1,33 @@
+# Build artifacts
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Generated ESP files
+output/
+
+# External dependencies (clone manually — see README)
+esper/
+balsa/
+
+# Compiled Papyrus scripts
+scripts/*.pex
+
+# Compiler logs/batch outputs
+scripts/compile_err.txt
+scripts/compile_out.txt
+scripts/compile_test_err.txt
+scripts/compile_test_out.txt
+
+# Backup files
+*.bak
+
+# IDE / editor
+.vs/
+.vscode/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db

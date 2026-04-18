@@ -1,0 +1,1 @@
+ScriptName TestCompile extends Quest
